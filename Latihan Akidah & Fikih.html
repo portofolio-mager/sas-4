@@ -1,0 +1,374 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Latihan Akidah & Fikih</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, study at home for a grade 4 child
+   IDEA an exam answer sheet: big question card, bubbles A–D, a strip of bubbles tracking every answer
+   PICTURE the question card itself, large, with the bubble strip under it
+   COLOUR white ground, emerald #0b6e4f leading, saffron #f2a900 accent, red for wrong
+   TYPE Baloo 2 display + Nunito text
+   LAYOUT laptop: one centred column 760px, setup panel then card; phone: same column, buttons full width */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1714);--ink:light-dark(#14201c,#e9f2ee);--mut:light-dark(#5b6b65,#9db0a8);--em:light-dark(#0b6e4f,#3fc995);--emt:light-dark(#e3f3ec,#13302a);--sa:#f2a900;--sat:light-dark(#fff4d6,#3a2f10);--bad:light-dark(#c62828,#ff6b6b);--badt:light-dark(#fdeaea,#3a1616);--line:light-dark(#d9e3df,#25362f);--card:light-dark(#ffffff,#122019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;margin:0}
+.top{background:var(--em);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:28px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:760px;margin:0 auto}
+h1{font:800 clamp(32px,6vw,46px)/1.05 "Baloo 2",Nunito,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.top p{margin:0;opacity:.92}
+main{padding-block:24px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.panel{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px}
+h2{font:800 22px/1.2 "Baloo 2",Nunito,sans-serif;margin:0 0 12px}
+.lbl{font-weight:800;margin:18px 0 8px}
+.subj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.opt{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;text-align:left;min-height:44px}
+.opt b{display:block;font:800 20px/1.2 "Baloo 2",Nunito,sans-serif}
+.opt span{color:var(--mut);font-size:14px}
+.opt[aria-pressed=true]{border-color:var(--em);background:var(--emt)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:800 16px Nunito,sans-serif;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:8px 18px;cursor:pointer;min-height:44px}
+.chip[aria-pressed=true]{border-color:var(--em);background:var(--em);color:#fff}
+.topics{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px}
+.topics label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.topics input{width:18px;height:18px;accent-color:var(--em)}
+.go{font:800 18px Nunito,sans-serif;background:var(--sa);color:#1d1600;border:0;border-radius:14px;padding:14px 24px;cursor:pointer;margin-top:20px;width:100%;min-height:52px}
+.go:hover{filter:brightness(1.05)}.go:focus-visible,.ans:focus-visible,.chip:focus-visible,.opt:focus-visible{outline:3px solid var(--sa);outline-offset:2px}
+.ghost{font:800 16px Nunito,sans-serif;background:none;color:var(--em);border:2px solid var(--em);border-radius:14px;padding:12px 18px;cursor:pointer;min-height:48px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;font-weight:800}
+.bar .sc{color:var(--em)}
+.prog{height:10px;background:var(--emt);border-radius:99px;overflow:hidden;margin-bottom:16px}
+.prog i{display:block;height:100%;background:var(--em);width:0;transition:width .3s}
+.qcard{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,30px)}
+.tag{display:inline-block;background:var(--sat);color:light-dark(#6b4a00,#ffd36b);font-weight:800;font-size:14px;border-radius:99px;padding:2px 12px;margin-bottom:10px}
+.qtext{font:700 clamp(20px,3.4vw,24px)/1.35 Nunito,sans-serif;margin:0 0 18px}
+.ans{display:flex;gap:12px;align-items:center;width:100%;font:600 17px/1.35 Nunito,sans-serif;color:inherit;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:10px;cursor:pointer;min-height:52px}
+.ans:hover:not(:disabled){border-color:var(--em)}
+.ans .bub{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--mut);display:grid;place-items:center;font-weight:800}
+.ans.ok{border-color:var(--em);background:var(--emt)}.ans.ok .bub{background:var(--em);border-color:var(--em);color:#fff}
+.ans.no{border-color:var(--bad);background:var(--badt)}.ans.no .bub{background:var(--bad);border-color:var(--bad);color:#fff}
+.ans:disabled{cursor:default}
+.fb{font-weight:800;min-height:26px;margin:4px 0 0}
+.fb.ok{color:var(--em)}.fb.no{color:var(--bad)}
+.nav{display:flex;gap:10px;margin-top:14px}.nav .go{margin:0;flex:1}
+.strip{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.strip i{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--line)}
+.strip i.ok{background:var(--em);border-color:var(--em)}.strip i.no{background:var(--bad);border-color:var(--bad)}.strip i.cur{border:2px solid var(--sa)}
+.big{font:800 clamp(64px,14vw,96px)/1 "Baloo 2",Nunito,sans-serif;color:var(--em);margin:6px 0}
+.res{text-align:center}
+.res .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.res .row .go{width:auto;margin:0}
+.wrong{margin-top:24px}
+.wrong li{border-bottom:1px solid var(--line);padding:10px 0}
+.wrong ol{padding-left:22px;margin:0}
+.wrong .y{color:var(--bad)}.wrong .c{color:var(--em);font-weight:800}
+.note{color:var(--mut);font-size:14px;margin-top:14px}
+@media(max-width:600px){.subj{grid-template-columns:1fr}.res .row .go,.res .row .ghost{width:100%}}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+</style>
+
+<header class="top"><div class="wrap">
+<h1>Latihan Akidah & Fikih</h1>
+<p>Kelas IV · persiapan SAS Ganjil 2026/2027 · 100 soal Akidah + 100 soal Fikih</p>
+</div></header>
+
+<main><div class="wrap" id="app"></div></main>
+
+<script>
+{
+const AKIDAH=[
+["Tasbih",[
+["Arti kalimat Subhanallah adalah …","Maha Suci Allah","Segala puji bagi Allah","Allah Maha Besar","Tiada Tuhan selain Allah"],
+["Kalimat Subhanallah disebut kalimat …","tasbih","tahmid","takbir","tahlil"],
+["Kalimat Alhamdulillah disebut kalimat …","tahmid","tasbih","takbir","istigfar"],
+["Kalimat Allahu Akbar disebut kalimat …","takbir","tasbih","tahmid","tahlil"],
+["Kalimat Laa ilaaha illallah disebut kalimat …","tahlil","tasbih","tahmid","takbir"],
+["Setelah salat fardu, tasbih dianjurkan dibaca sebanyak …","33 kali","10 kali","7 kali","100 kali"],
+["Tujuan membaca tasbih adalah …","menyucikan Allah dari segala kekurangan","meminta tambahan uang jajan","memohon ampun atas dosa","berterima kasih kepada teman"],
+["Ketika berjalan menuruni jalan atau tangga, kita dianjurkan membaca …","Subhanallah","Allahu Akbar","Alhamdulillah","Innalillahi"],
+["Ketika berjalan menaiki tanjakan, kita dianjurkan membaca …","Allahu Akbar","Subhanallah","Astaghfirullah","Masya Allah"],
+["Ketika melihat atau mendengar sesuatu yang mengherankan, kita mengucapkan …","Subhanallah","Alhamdulillah","Insya Allah","Bismillah"],
+["Membaca tasbih termasuk ibadah yang disebut …","zikir","zakat","puasa","sedekah"],
+["Orang yang rajin bertasbih hatinya menjadi …","tenang","sombong","gelisah","malas"],
+["Contoh pengamalan kalimat tasbih yang benar adalah …","membaca Subhanallah 33 kali setelah salat","membaca Subhanallah ketika bersin","membaca Subhanallah sebelum makan","membaca Subhanallah ketika berbuat salah"],
+["Ketika bersin, kita mengucapkan …","Alhamdulillah","Subhanallah","Allahu Akbar","Astaghfirullah"]]],
+["Asmaul Husna",[
+["Asmaul Husna artinya …","nama-nama Allah yang baik","sifat-sifat para nabi","nama kitab-kitab Allah","nama malaikat-malaikat Allah"],
+["Jumlah Asmaul Husna yang dikenal ada …","99","25","10","114"],
+["Al-Malik artinya Allah Maha …","Merajai","Suci","Perkasa","Pengasih"],
+["Al-Aziz artinya Allah Maha …","Perkasa","Merajai","Suci","Pengampun"],
+["Al-Quddus artinya Allah Maha …","Suci","Perkasa","Merajai","Melihat"],
+["Allah adalah Raja yang menguasai seluruh alam. Ini makna dari …","Al-Malik","Al-Quddus","Al-Aziz","Ar-Rahman"],
+["Allah tidak dapat dikalahkan oleh siapa pun. Ini sesuai dengan nama …","Al-Aziz","Al-Malik","Al-Quddus","Al-Bashir"],
+["Allah suci dari segala kekurangan dan kesalahan. Ini sesuai dengan nama …","Al-Quddus","Al-Aziz","Al-Malik","Al-Alim"],
+["Sikap meneladani Al-Malik ketika menjadi ketua kelas adalah …","memimpin dengan adil dan bertanggung jawab","memerintah teman semaunya","sombong karena menjadi ketua","tidak mau mendengar pendapat teman"],
+["Sikap meneladani Al-Aziz adalah …","rajin berolahraga dan pantang menyerah","suka berkelahi dengan teman","menindas teman yang lemah","mudah putus asa"],
+["Sikap meneladani Al-Quddus adalah …","menjaga kebersihan badan dan hati","membuang sampah sembarangan","berbohong kepada orang tua","iri kepada teman"],
+["Kekuasaan raja di dunia terbatas, sedangkan kekuasaan Allah …","tidak terbatas","sama dengan raja","ada batas waktunya","bisa direbut orang lain"],
+["Menjaga hati dari sifat iri dan dengki adalah cara meneladani …","Al-Quddus","Al-Aziz","Al-Malik","Al-Khaliq"],
+["Ayat Al-Qur'an yang menyebutkan Asmaul Husna salah satunya adalah surah …","Al-A'raf ayat 180","Al-Fatihah ayat 1","An-Nas ayat 1","Al-Kautsar ayat 2"],
+["Orang yang meneladani Al-Malik tidak akan bersikap …","sewenang-wenang","adil","bijaksana","rendah hati"]]],
+["Masya Allah",[
+["Arti kalimat Masya Allah adalah …","inilah yang dikehendaki Allah","jika Allah menghendaki","Maha Suci Allah","segala puji bagi Allah"],
+["Masya Allah diucapkan ketika …","melihat sesuatu yang indah atau menakjubkan","mendengar kabar duka","berbuat kesalahan","akan tidur"],
+["Mendengar teman menjadi juara lomba, ucapan yang tepat adalah …","Masya Allah","Innalillahi","Astaghfirullah","Na'udzubillah"],
+["Manfaat mengucapkan Masya Allah adalah …","menjauhkan diri dari sifat sombong dan iri","membuat kita cepat kaya","supaya dipuji orang","supaya menang lomba"],
+["Kalimat Insya Allah diucapkan ketika …","berjanji akan melakukan sesuatu","melihat pelangi","bersin","mendengar kabar duka"],
+["Ketika mendengar kabar ada orang meninggal, kita mengucapkan …","Innalillahi wa inna ilaihi raji'un","Masya Allah","Subhanallah","Alhamdulillah"],
+["Kalimat Masya Allah mengingatkan bahwa semua keindahan berasal dari …","Allah","manusia","alam itu sendiri","kebetulan"],
+["Andi melihat sawah hijau dan gunung yang indah. Ia mengucapkan …","Masya Allah","Astaghfirullah","Innalillahi","Bismillah"],
+["Masya Allah laa quwwata illa billah artinya: tiada kekuatan kecuali …","dengan pertolongan Allah","dengan kerja keras saja","dengan uang","dengan bantuan teman"],
+["Saat melihat gambar teman yang bagus, sebaiknya kita …","mengucapkan Masya Allah dan memujinya","mengejeknya","merobeknya","diam saja karena iri"],
+["Masya Allah boleh diucapkan saat melihat kelebihan pada …","diri sendiri maupun orang lain","orang kaya saja","hewan saja","tidak ada"],
+["Mengucapkan Masya Allah termasuk zikir untuk …","mengagumi kebesaran Allah","meminta maaf","memulai makan","menolak ajakan"],
+["Ketika berbuat kesalahan, kita mengucapkan …","Astaghfirullah","Masya Allah","Subhanallah","Alhamdulillah"],
+["Sikap yang benar ketika teman memiliki sepeda baru adalah …","mengucapkan Masya Allah dan ikut senang","iri dan cemberut","merusak sepedanya","mengejek temannya"]]],
+["Iman kepada Kitab",[
+["Rukun iman ada …","6","5","4","7"],
+["Rukun iman yang pertama adalah iman kepada …","Allah","malaikat","kitab-kitab Allah","rasul"],
+["Iman kepada kitab-kitab Allah adalah rukun iman yang ke …","3","2","4","5"],
+["Rukun iman setelah iman kepada kitab adalah iman kepada …","rasul","malaikat","hari akhir","qada dan qadar"],
+["Rukun iman yang terakhir adalah iman kepada …","qada dan qadar","hari akhir","rasul","kitab"],
+["Kitab Taurat diturunkan kepada Nabi …","Musa a.s.","Daud a.s.","Isa a.s.","Muhammad saw."],
+["Kitab Injil diturunkan kepada Nabi …","Isa a.s.","Musa a.s.","Daud a.s.","Ibrahim a.s."],
+["Kitab Al-Qur'an diturunkan kepada Nabi …","Muhammad saw.","Isa a.s.","Musa a.s.","Ibrahim a.s."],
+["Kitab yang diturunkan kepada Nabi Daud a.s. adalah …","Zabur","Taurat","Injil","Al-Qur'an"],
+["Al-Qur'an diturunkan dalam bahasa …","Arab","Ibrani","Suryani","Qibti"],
+["Kitab Taurat diturunkan dalam bahasa …","Ibrani","Arab","Suryani","Qibti"],
+["Suhuf artinya …","lembaran-lembaran wahyu","kitab yang tebal","nama malaikat","nama nabi"],
+["Salah satu nabi yang menerima suhuf adalah Nabi …","Adam a.s.","Isa a.s.","Daud a.s.","Muhammad saw."],
+["Selain Nabi Ibrahim, nabi yang menerima suhuf adalah Nabi …","Syits a.s.","Yusuf a.s.","Sulaiman a.s.","Yunus a.s."],
+["Nabi Idris a.s. menerima wahyu berupa …","suhuf","kitab Zabur","kitab Taurat","kitab Injil"],
+["Malaikat yang bertugas menyampaikan wahyu adalah …","Jibril","Mikail","Israfil","Izrail"],
+["Al-Qur'an pertama kali turun di …","Gua Hira","Gua Tsur","Masjidil Haram","Madinah"],
+["Al-Qur'an pertama kali diturunkan pada bulan …","Ramadan","Syawal","Muharram","Zulhijah"],
+["Al-Qur'an pertama kali turun pada tanggal …","17 Ramadan","1 Syawal","10 Muharram","27 Rajab"],
+["Peristiwa turunnya Al-Qur'an pertama kali disebut …","Nuzulul Qur'an","Isra Mikraj","Hijrah","Maulid Nabi"],
+["Al-Qur'an diturunkan pada malam yang mulia, yaitu …","Lailatul Qadar","malam Jumat","malam Isra","malam tahun baru"],
+["Ayat Al-Qur'an yang pertama kali turun adalah …","Al-Alaq ayat 1–5","Al-Fatihah ayat 1–7","Al-Muddatstsir ayat 1–7","An-Nas ayat 1–6"],
+["Al-Qur'an diturunkan secara bertahap selama kurang lebih …","23 tahun","10 tahun","40 tahun","1 tahun"],
+["Jumlah surah dalam Al-Qur'an ada …","114","30","99","120"],
+["Al-Qur'an terdiri atas … juz","30","114","25","60"],
+["Al-Qur'an adalah kitab terakhir yang berfungsi sebagai …","penyempurna kitab-kitab sebelumnya","pengganti salat","bacaan untuk orang Arab saja","bacaan hiburan"],
+["Cara beriman kepada Al-Qur'an adalah …","membaca, mempelajari, dan mengamalkannya","menyimpannya saja di lemari","membacanya hanya saat Ramadan","menjadikannya hiasan dinding"],
+["Al-Qur'an disebut juga Al-Furqan yang artinya …","pembeda antara yang benar dan yang salah","lembaran-lembaran","cahaya bulan","nama malaikat"]]],
+["Amanah",[
+["Amanah artinya …","dapat dipercaya","suka berbohong","pemalas","pemarah"],
+["Lawan dari sifat amanah adalah …","khianat","jujur","sabar","ikhlas"],
+["Menjalankan salat lima waktu adalah amanah kepada …","Allah","sesama manusia","diri sendiri","hewan"],
+["Menjaga barang pinjaman teman adalah amanah kepada …","sesama manusia","Allah","diri sendiri","lingkungan"],
+["Menjaga kesehatan dengan makan teratur adalah amanah kepada …","diri sendiri","sesama manusia","guru","tetangga"],
+["Contoh sikap amanah di sekolah adalah …","melaksanakan piket kelas sesuai jadwal","mencontek saat ulangan","tidak mengerjakan PR","merusak buku perpustakaan"],
+["Tanda orang munafik ada …","3","2","5","6"],
+["Tanda orang munafik adalah berdusta, ingkar janji, dan …","berkhianat jika dipercaya","rajin salat","suka menolong","bersedekah"],
+["Akibat orang yang berkhianat adalah …","tidak dipercaya orang lain dan berdosa","disayang banyak orang","mendapat pahala","menjadi terkenal"],
+["Sejak muda Nabi Muhammad saw. mendapat gelar …","Al-Amin","Al-Malik","Al-Aziz","Al-Quddus"],
+["Rudi dititipi surat oleh guru untuk orang tuanya dan ia menyampaikannya. Sikap Rudi disebut …","amanah","khianat","iri","boros"],
+["Sikap amanah saat meminjam buku perpustakaan adalah …","mengembalikannya tepat waktu dalam keadaan baik","mencoret-coret bukunya","tidak mengembalikannya","meminjamkannya lagi tanpa izin"],
+["Orang yang amanah akan …","dipercaya dan disukai orang lain","dijauhi teman","sering dimarahi","selalu merugi"],
+["Ketua kelas yang memakai uang kas untuk jajan sendiri bersikap …","khianat","amanah","jujur","sabar"],
+["Sikap amanah ketika diberi uang jajan untuk sepekan adalah …","menggunakannya dengan hemat sesuai kebutuhan","menghabiskannya dalam sehari","membeli barang yang tidak perlu","berbohong agar diberi tambahan"]]],
+["Sabar",[
+["Sabar artinya …","menahan diri dari marah, mengeluh, dan putus asa","cepat marah","mudah menyerah","membalas dendam"],
+["Allah selalu bersama orang-orang yang …","sabar","sombong","malas","kikir"],
+["Sikap sabar ketika sakit adalah …","berdoa, minum obat, dan tidak mengeluh","marah-marah","menyalahkan orang lain","menolak berobat"],
+["Nilai ulangan Dina kurang bagus. Sikap sabar yang tepat adalah …","menerimanya lalu belajar lebih giat","merobek kertas ulangan","menyalahkan guru","berhenti belajar"],
+["Sikap sabar ketika antre di kantin adalah …","menunggu giliran dengan tertib","menyerobot antrean","mendorong teman","marah-marah"],
+["Ketika diejek teman, sikap sabar adalah …","tidak membalas dan memaafkannya","balas mengejek","memukulnya","membanting barang"],
+["Salah satu keutamaan orang yang sabar adalah …","dicintai Allah","dijauhi teman","dosanya bertambah","rezekinya hilang"],
+["Balasan bagi orang yang sabar adalah …","pahala yang besar dan surga","hukuman","dimarahi orang","kerugian"],
+["Salah satu jenis sabar adalah sabar dalam …","menjalankan ketaatan kepada Allah","berbuat maksiat","bermalas-malasan","bermain gim"],
+["Tetap bangun untuk salat Subuh walau mengantuk termasuk sabar dalam …","ketaatan","menghadapi musibah","menjauhi maksiat","bermain"],
+["Menahan diri agar tidak mencontek saat ulangan termasuk sabar dalam …","menjauhi maksiat","menghadapi musibah","menunggu antrean","menghadapi sakit"],
+["Nabi yang terkenal sangat sabar ketika diuji penyakit bertahun-tahun adalah Nabi …","Ayyub a.s.","Daud a.s.","Sulaiman a.s.","Idris a.s."],
+["Lawan dari sifat sabar adalah …","mudah marah dan putus asa","tabah","tekun","tenang"],
+["Andi kalah lomba lari. Sikap sabar yang tepat adalah …","menerima kekalahan dan memberi selamat kepada pemenang","marah kepada juri","berhenti berlatih selamanya","mengejek pemenang"]]]
+];
+
+const FIKIH=[
+["Khitan",[
+["Khitan adalah …","memotong kulit yang menutupi ujung kemaluan laki-laki","memotong kuku","mencukur rambut","mandi wajib"],
+["Nama lain khitan adalah …","sunat","wudu","tayamum","akikah"],
+["Menurut Mazhab Syafi'i, hukum khitan bagi laki-laki adalah …","wajib","makruh","mubah","haram"],
+["Nabi yang pertama kali berkhitan adalah Nabi …","Ibrahim a.s.","Adam a.s.","Muhammad saw.","Nuh a.s."],
+["Nabi Ibrahim a.s. berkhitan pada usia …","80 tahun","10 tahun","40 tahun","7 tahun"],
+["Alat yang digunakan Nabi Ibrahim a.s. untuk berkhitan adalah …","kapak (qadum)","pisau dapur","gunting","batu"],
+["Manfaat khitan bagi kesehatan adalah …","memudahkan membersihkan diri dan mencegah penyakit","membuat tubuh lebih tinggi","membuat cepat pintar","membuat tidak perlu mandi"],
+["Keutamaan khitan adalah …","mengikuti sunah para nabi dan menyempurnakan kesucian","membuat kaya","agar mendapat banyak hadiah","agar disebut pemberani"],
+["Khitan termasuk salah satu perkara …","fitrah","rukun Islam","rukun iman","rukun salat"],
+["Perkara fitrah selain khitan adalah …","memotong kuku","memanjangkan kuku","jarang mandi","membiarkan rambut ketiak panjang"],
+["Khitan berkaitan dengan ibadah karena …","membantu menjaga tubuh dari najis saat salat","hanya tradisi saja","supaya mendapat hadiah","tidak ada hubungannya"],
+["Waktu khitan yang baik untuk anak laki-laki adalah …","sebelum balig","setelah tua","setelah menikah","tidak ada waktunya"],
+["Sikap yang baik bagi anak yang akan dikhitan adalah …","berani dan berdoa","lari bersembunyi","menangis dan menolak","marah kepada orang tua"],
+["Khitan dalam bahasa Arab berasal dari kata yang berarti …","memotong","membasuh","mengusap","menyiram"],
+["Khitan adalah ajaran yang berasal dari syariat (millah) Nabi …","Ibrahim a.s.","Musa a.s.","Isa a.s.","Daud a.s."],
+["Orang yang sudah dikhitan harus tetap …","menjaga kebersihan dirinya","tidak mandi","tidak salat","malas bersuci"]]],
+["Balig",[
+["Balig artinya …","sudah dewasa menurut ajaran Islam","masih bayi","masih anak kecil","sudah tua"],
+["Tanda balig bagi anak laki-laki adalah …","ihtilam (mimpi basah)","haid","gigi tanggal","sudah bisa membaca"],
+["Tanda balig yang khusus bagi anak perempuan adalah …","haid","tumbuh gigi","tinggi badan bertambah","pandai memasak"],
+["Jika belum ada tanda lain, seseorang dianggap balig ketika berusia …","15 tahun","7 tahun","10 tahun","20 tahun"],
+["Anak perempuan paling cepat mengalami haid sekitar usia …","9 tahun","3 tahun","5 tahun","20 tahun"],
+["Mukallaf artinya …","orang yang sudah dibebani hukum syariat","anak yang belum tamyiz","orang yang sedang sakit","orang yang sedang bepergian"],
+["Syarat seseorang menjadi mukallaf adalah …","balig dan berakal","kaya dan pintar","tinggi dan kuat","sudah menikah"],
+["Tamyiz artinya …","sudah bisa membedakan yang baik dan yang buruk","sudah menikah","sudah tua","belum bisa berbicara"],
+["Anak biasanya mulai tamyiz pada usia sekitar …","7 tahun","1 tahun","3 tahun","20 tahun"],
+["Anak diperintahkan untuk mulai salat ketika berusia …","7 tahun","2 tahun","15 tahun","20 tahun"],
+["Batas aurat laki-laki adalah …","antara pusar sampai lutut","seluruh tubuh","kepala saja","kaki saja"],
+["Batas aurat perempuan adalah …","seluruh tubuh kecuali wajah dan telapak tangan","antara pusar sampai lutut","kepala saja","tangan dan kaki saja"],
+["Menutup aurat termasuk syarat sah …","salat","puasa","zakat","sedekah"],
+["Orang yang sudah balig lalu meninggalkan salat akan …","berdosa","tidak apa-apa","mendapat pahala","dipuji"],
+["Amal baik anak yang belum balig …","tetap mendapat pahala","tidak dihitung","menjadi dosa","sia-sia"],
+["Setelah balig, seseorang wajib …","menjalankan perintah Allah dan menjauhi larangan-Nya","berhenti belajar","bekerja mencari uang","pindah rumah"],
+["Orang gila tidak termasuk mukallaf karena …","tidak berakal","belum makan","miskin","tidak bersekolah"],
+["Pakaian yang baik untuk salat adalah …","menutup aurat, bersih, dan tidak ketat","tipis dan transparan","ketat dan pendek","kotor terkena najis"]]],
+["Ihtilam",[
+["Ihtilam artinya …","mimpi basah, yaitu keluar air mani saat tidur","buang air kecil","bersin saat tidur","mengigau"],
+["Orang yang mengalami ihtilam berada dalam keadaan …","junub (hadas besar)","hadas kecil","suci","sehat sekali"],
+["Junub artinya …","keadaan berhadas besar","keadaan suci","keadaan sakit","keadaan lapar"],
+["Cara bersuci dari junub adalah …","mandi wajib","berwudu","istinja saja","mencuci tangan"],
+["Jika mimpi basah di siang hari saat puasa, puasanya …","tetap sah","batal","wajib diganti","makruh"],
+["Mimpi basah (ihtilam) biasanya terjadi ketika seseorang sedang …","tidur","makan","belajar","bermain"],
+["Orang yang sedang junub dilarang …","salat","makan","tidur","berbicara"],
+["Orang yang sedang junub juga dilarang …","menyentuh mushaf dan berdiam di masjid","minum air","belajar","bermain"],
+["Jika bangun tidur menemukan bekas mani di pakaian, ia …","wajib mandi wajib","cukup berwudu","tidak perlu apa-apa","cukup ganti baju"],
+["Pakaian yang terkena air mani sebaiknya …","dicuci","dibiarkan saja","langsung dipakai salat","disimpan"],
+["Jika bermimpi tetapi tidak keluar air mani, maka …","tidak wajib mandi","wajib mandi","wajib puasa","wajib tayamum"],
+["Mandi wajib karena junub harus dilakukan sebelum …","salat","makan","tidur","bermain"],
+["Keadaan setelah ihtilam termasuk …","hadas besar","hadas kecil","najis ringan","najis berat"],
+["Sikap yang benar ketika pertama kali mengalami ihtilam adalah …","tidak malu bertanya kepada orang tua dan segera mandi wajib","menyembunyikannya dan tidak mandi","langsung salat tanpa bersuci","merasa takut dan menangis"],
+["Ihtilam menandakan bahwa seorang anak laki-laki sudah …","balig","tamyiz","tua","sakit"]]],
+["Haid dan Istihadah",[
+["Haid adalah …","darah yang keluar dari rahim perempuan secara rutin saat sehat","darah karena luka","darah setelah melahirkan","darah karena penyakit"],
+["Masa haid paling sedikit adalah …","sehari semalam","satu jam","tiga hari","tujuh hari"],
+["Masa haid paling lama adalah …","15 hari","7 hari","30 hari","40 hari"],
+["Pada umumnya masa haid berlangsung …","6 atau 7 hari","1 hari","20 hari","40 hari"],
+["Ciri darah haid adalah …","merah kehitaman, kental, dan berbau","merah segar dan encer","bening seperti air","putih"],
+["Istihadah adalah …","darah penyakit yang keluar di luar masa haid dan nifas","darah haid","darah setelah melahirkan","darah karena mimisan"],
+["Ciri darah istihadah adalah …","merah segar, encer, dan tidak berbau","merah kehitaman dan kental","putih kental","berwarna kuning"],
+["Perempuan yang sedang haid dilarang …","salat dan puasa","makan","tidur","belajar"],
+["Salat yang ditinggalkan karena haid …","tidak perlu diganti","wajib diganti","diganti dua kali","diganti dengan sedekah"],
+["Puasa Ramadan yang ditinggalkan karena haid …","wajib diganti (diqada)","tidak perlu diganti","boleh diganti salat","diganti dengan tidur"],
+["Perempuan yang mengalami istihadah …","tetap wajib salat dan puasa","dilarang salat","dilarang puasa","dilarang ke sekolah"],
+["Sebelum salat, perempuan yang istihadah harus …","membersihkan darah, memakai pembalut, lalu berwudu setiap akan salat","mandi wajib sepuluh kali","tidak perlu bersuci","menunggu sampai darah berhenti"],
+["Setelah haid selesai, cara bersucinya adalah …","mandi wajib","berwudu saja","tayamum","mencuci tangan"],
+["Selain salat dan puasa, perempuan haid juga dilarang …","berdiam di masjid","makan","tidur","belajar"],
+["Darah yang keluar setelah melahirkan disebut …","nifas","haid","istihadah","mani"],
+["Darah yang keluar lebih dari 15 hari, kelebihannya disebut …","istihadah","haid","nifas","wiladah"],
+["Haid merupakan tanda balig bagi …","perempuan","laki-laki","bayi","orang tua"],
+["Haid menyebabkan seseorang berada dalam keadaan …","hadas besar","hadas kecil","suci","najis ringan"]]],
+["Mandi Wajib, Najis dan Hadas",[
+["Mandi wajib disebut juga …","mandi besar atau mandi junub","mandi sunah","wudu","istinja"],
+["Rukun mandi wajib yang pertama adalah …","niat","membaca basmalah","berwudu","memakai sabun"],
+["Rukun mandi wajib adalah …","niat dan meratakan air ke seluruh tubuh","membaca basmalah dan memakai sabun","berwudu dan berkumur","mandi tiga kali sehari"],
+["Yang termasuk sunah mandi wajib adalah …","membaca basmalah dan berwudu sebelum mandi","niat","meratakan air ke seluruh tubuh","menghilangkan najis"],
+["Saat mandi wajib, disunahkan mendahulukan anggota tubuh bagian …","kanan","kiri","bawah","belakang"],
+["Disunahkan membasuh anggota tubuh saat mandi wajib sebanyak …","3 kali","5 kali","7 kali","10 kali"],
+["Yang menyebabkan seseorang wajib mandi adalah …","haid, nifas, dan junub","buang air kecil","tidur","makan"],
+["Air yang dipakai untuk mandi wajib adalah …","air suci dan menyucikan (air mutlak)","air teh","air kopi","air sabun bekas"],
+["Contoh air mutlak adalah …","air hujan, air sumur, dan air sungai","air sirup","air kelapa","air teh"],
+["Najis adalah …","kotoran yang wajib dibersihkan","keadaan tidak suci yang tidak terlihat","air yang suci","debu yang bersih"],
+["Hadas adalah …","keadaan tidak suci yang menghalangi ibadah dan tidak terlihat","kotoran yang terlihat","air bekas mandi","debu di lantai"],
+["Perbedaan najis dan hadas adalah …","najis bisa dilihat bendanya, hadas tidak terlihat","najis dan hadas sama saja","hadas bisa dilihat, najis tidak","najis hanya ada pada hewan"],
+["Cara bersuci dari hadas kecil adalah …","berwudu","mandi wajib","istinja","mencuci baju"],
+["Cara bersuci dari hadas besar adalah …","mandi wajib","berwudu","istinja","menyikat gigi"],
+["Jika tidak ada air, seseorang bersuci dengan …","tayamum","istinja","diam saja","mengelap dengan kain"],
+["Contoh hadas kecil adalah …","buang air kecil","haid","junub","nifas"],
+["Contoh hadas besar adalah …","haid","kentut","buang air kecil","tidur nyenyak"],
+["Contoh najis ringan (mukhaffafah) adalah …","air kencing bayi laki-laki yang hanya minum ASI","air liur anjing","darah","kotoran manusia"],
+["Contoh najis berat (mughallazah) adalah …","air liur anjing dan babi","air kencing bayi","darah nyamuk","debu"],
+["Contoh najis sedang (mutawassitah) adalah …","darah, kotoran, dan air kencing","air liur anjing","air hujan","air mutlak"],
+["Cara menyucikan najis berat adalah …","dibasuh 7 kali, salah satunya dengan tanah","dibasuh sekali","dilap dengan tisu","dijemur saja"],
+["Cara menyucikan najis ringan adalah …","dipercikkan air ke tempat najis","dibasuh 7 kali dengan tanah","dibiarkan kering","ditutup kain"],
+["Membersihkan diri setelah buang air disebut …","istinja","tayamum","wudu","mandi wajib"],
+["Mandi wajib dilakukan agar …","suci dari hadas besar sehingga boleh beribadah","badan wangi saja","rambut tidak kusut","tidak mengantuk"],
+["Mandi pada hari Jumat sebelum salat Jumat hukumnya …","sunah","wajib","haram","makruh"],
+["Niat mandi wajib dilakukan di dalam …","hati","tulisan","buku","pikiran orang lain"],
+["Saat mandi wajib, bagian yang harus terkena air adalah …","seluruh tubuh, termasuk rambut dan lipatan kulit","wajah saja","tangan dan kaki saja","kepala saja"],
+["Contoh air suci tetapi tidak menyucikan adalah …","air kelapa","air hujan","air sumur","air laut"],
+["Bangkai hewan (kecuali ikan dan belalang) termasuk …","najis","suci","hadas","air mutlak"],
+["Najis dianggap sudah suci jika sudah hilang …","bendanya, warnanya, baunya, dan rasanya","baunya saja","warnanya saja","airnya saja"],
+["Tayamum dilakukan dengan menggunakan …","debu yang suci","pasir basah","lumpur","abu rokok"],
+["Bersuci dalam bahasa Arab disebut …","thaharah","tayamum","istinja","najis"],
+["Najis dan hadas sama-sama harus dihilangkan sebelum …","salat","makan","tidur","bermain"]]]
+];
+
+const BANK={Akidah:AKIDAH,Fikih:FIKIH};
+const flat=(arr,s)=>arr.flatMap(([t,qs])=>qs.map(q=>({s,t,q:q[0],a:q[1],w:q.slice(2,5)})));
+const ALL={Akidah:flat(AKIDAH,"Akidah"),Fikih:flat(FIKIH,"Fikih")};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const L="ABCD";
+const app=document.getElementById("app");
+let cfg={subj:"Akidah",n:35,topics:new Set(AKIDAH.map(x=>x[0]))};
+let st=null;
+
+function pool(){
+  const subs=cfg.subj==="Campuran"?["Akidah","Fikih"]:[cfg.subj];
+  return subs.flatMap(s=>ALL[s]).filter(q=>cfg.subj==="Campuran"||cfg.topics.has(q.t));
+}
+function setup(){
+  const p=pool().length;
+  const subjBtn=(k,d)=>`<button class="opt" data-s="${k}" aria-pressed="${cfg.subj===k}"><b>${k}</b><span>${d}</span></button>`;
+  const topicList=cfg.subj==="Campuran"?"":`<div class="lbl">Materi</div><div class="topics">${BANK[cfg.subj].map(([t,qs])=>`<label><input type="checkbox" data-t="${esc(t)}" ${cfg.topics.has(t)?"checked":""}>${esc(t)} (${qs.length})</label>`).join("")}</div>`;
+  app.innerHTML=`<section class="panel">
+  <h2>Pilih latihan</h2>
+  <div class="subj">${subjBtn("Akidah","100 soal")}${subjBtn("Fikih","100 soal")}${subjBtn("Campuran","200 soal")}</div>
+  ${topicList}
+  <div class="lbl">Jumlah soal</div>
+  <div class="chips">${[10,20,35,50,100].map(n=>`<button class="chip" data-n="${n}" aria-pressed="${cfg.n===n}">${n}</button>`).join("")}</div>
+  <button class="go" id="start" ${p?"":"disabled"}>Mulai · ${Math.min(cfg.n,p)} soal acak</button>
+  <p class="note">Setiap kali mulai atau mengulang, urutan soal dan urutan pilihan A–D diacak ulang. 35 soal = sama seperti jumlah soal ujian.</p>
+  </section>`;
+  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{cfg.subj=b.dataset.s;if(b.dataset.s!=="Campuran")cfg.topics=new Set(BANK[b.dataset.s].map(x=>x[0]));setup()});
+  app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{cfg.n=+b.dataset.n;setup()});
+  app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{c.checked?cfg.topics.add(c.dataset.t):cfg.topics.delete(c.dataset.t);setup()});
+  document.getElementById("start").onclick=()=>start(pool());
+}
+function start(src){
+  const qs=shuffle(src).slice(0,cfg.n).map(q=>({...q,opts:shuffle([q.a,...q.w])}));
+  st={qs,i:0,res:[],pick:null};
+  render();
+}
+let timer=null;
+function advance(){clearInterval(timer);st.i++;st.pick=null;st.i<st.qs.length?render():result();window.scrollTo({top:0})}
+function render(){
+  const {qs,i,res}=st,q=qs[i],ok=res.filter(r=>r.ok).length,done=st.pick!==null;
+  app.innerHTML=`<div class="bar"><span>Soal ${i+1} dari ${qs.length}</span><span class="sc">Benar ${ok}</span></div>
+  <div class="prog"><i style="width:${(res.length/qs.length)*100}%"></i></div>
+  <section class="qcard">
+  <span class="tag">${esc(q.s)} · ${esc(q.t)}</span>
+  <p class="qtext">${esc(q.q)}</p>
+  ${q.opts.map((o,k)=>{let c="";if(done){if(o===q.a)c="ok";else if(o===st.pick)c="no"}return`<button class="ans ${c}" data-k="${k}" ${done?"disabled":""}><span class="bub">${L[k]}</span><span>${esc(o)}</span></button>`}).join("")}
+  <p class="fb ${done?(st.pick===q.a?"ok":"no"):""}">${done?(st.pick===q.a?'Benar! Hebat. Lanjut otomatis dalam <span id="cd">2</span> detik…':"Belum tepat. Jawaban benar: "+L[q.opts.indexOf(q.a)]+". "+esc(q.a)+'<br>Lanjut otomatis dalam <span id="cd">3</span> detik…'):""}</p>
+  <div class="nav">${done?`<button class="go" id="next">${i+1<qs.length?"Soal berikutnya":"Lihat nilai"}</button>`:""}</div>
+  <div class="strip">${qs.map((_,k)=>`<i class="${res[k]?(res[k].ok?"ok":"no"):""} ${k===i?"cur":""}"></i>`).join("")}</div>
+  </section>
+  <p class="note"><button class="ghost" id="quit">Kembali ke menu</button></p>`;
+  app.querySelectorAll(".ans").forEach(b=>b.onclick=()=>{const o=q.opts[+b.dataset.k];st.pick=o;st.res.push({ok:o===q.a,q,pick:o});render();document.getElementById("next")?.focus();{const cur=st;let left=o===q.a?2:3;timer=setInterval(()=>{left--;if(st!==cur||st.i!==i){clearInterval(timer);return}if(left<=0)advance();else{const cd=document.getElementById("cd");if(cd)cd.textContent=left}},1000)}});
+  const nx=document.getElementById("next");
+  if(nx)nx.onclick=advance;
+  document.getElementById("quit").onclick=()=>{clearInterval(timer);st=null;setup()};
+}
+function result(){
+  const {res}=st,ok=res.filter(r=>r.ok).length,n=res.length,v=Math.round(ok/n*100);
+  const wrong=res.filter(r=>!r.ok);
+  const msg=v>=90?"Luar biasa! Siap ujian.":v>=75?"Bagus! Ulangi soal yang salah.":v>=50?"Lumayan. Pelajari lagi materinya, lalu coba lagi.":"Ayo belajar lagi, pasti bisa!";
+  app.innerHTML=`<section class="panel res">
+  <h2>Nilai kamu</h2>
+  <div class="big">${v}</div>
+  <p><b>${ok}</b> benar dari <b>${n}</b> soal. ${msg}</p>
+  <div class="row"><button class="go" id="again">Ulangi dengan soal acak baru</button>${wrong.length?`<button class="ghost" id="retry">Latih ${wrong.length} soal yang salah</button>`:""}<button class="ghost" id="menu">Menu</button></div>
+  </section>
+  ${wrong.length?`<section class="panel wrong"><h2>Soal yang salah</h2><ol>${wrong.map(r=>`<li>${esc(r.q.q)}<br><span class="y">Jawabanmu: ${esc(r.pick)}</span><br><span class="c">Benar: ${esc(r.q.a)}</span></li>`).join("")}</ol></section>`:""}`;
+  document.getElementById("again").onclick=()=>start(pool());
+  document.getElementById("menu").onclick=()=>{st=null;setup()};
+  const rt=document.getElementById("retry");
+  if(rt)rt.onclick=()=>{const src=wrong.map(r=>r.q);const qs=shuffle(src).map(q=>({...q,opts:shuffle([q.a,...q.w])}));st={qs,i:0,res:[],pick:null};render()};
+}
+setup();
+}
+</script>
+
+</body></html>
